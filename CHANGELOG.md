@@ -2,6 +2,11 @@
 
 New prompts are added in batches. Each entry lists what changed.
 
+## 2026-11-23
+
+- [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md): 20 new prompts (31–50), mostly for clothing sellers. Flat lays, hanger shots, mannequin and ghost mannequin photos put on a real model, garment length kept, one model across a whole collection, plus outfits described in one sentence.
+- Trends table: added flat lay to on-model, linked to the [AI clothes changer](https://pictcraft.com/ai-clothes-changer).
+
 ## 2026-11-20
 
 - New category: [Christmas and holiday photos](prompts/image-to-image/christmas-holiday.md), 30 prompts. Christmas photos, matching pajamas, ugly Christmas sweaters, holiday cards, New Year and Hanukkah.

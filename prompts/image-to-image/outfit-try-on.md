@@ -241,3 +241,163 @@ Tags: outfit, evening, styling
 ```text
 Change her daytime outfit to a night-out look: a black silk slip skirt, a fitted black top and thin gold jewelry. Keep her face, hair and pose, and the same restaurant background.
 ```
+
+## 31. Flat-lay dress on a model
+
+Tags: try-on, dress, e-commerce, two images
+
+```text
+Dress the woman in the first image in the dress from the second image, which is a flat lay. Match its color, fabric, print, buttons and length exactly, and let it hang naturally on her body. Keep her face, hair, pose, background and light unchanged.
+```
+
+## 32. Hanger shot to on-model photo
+
+Tags: try-on, shirt, e-commerce, two images
+
+```text
+Put the shirt from the second image, shot on a hanger, on the model in the first image. Keep the print lined up the way it is on the real shirt, keep the collar shape and button count, and tuck it in the way the model's current top is worn. Keep the face, pose and background.
+```
+
+## 33. Mannequin to real model
+
+Tags: try-on, e-commerce, mannequin, two images
+
+```text
+The second image shows a coat on a store mannequin. Dress the person in the first image in that coat, with the same color, lapels, pockets and length. Fit it to a real body with soft folds at the elbows. Keep the person's face, pose and background.
+```
+
+## 34. Keep the garment length
+
+Tags: try-on, length, skirt, two images
+
+```text
+Dress the person in the first image in the skirt from the second image. A midi skirt stays midi: the hem should fall at mid-calf, not above the knee. Keep the fabric, pleats and color exactly, and keep the top, face and pose unchanged.
+```
+
+## 35. One model, a whole collection
+
+Tags: try-on, lookbook, e-commerce, series
+
+```text
+Dress the model in the first image in the outfit from the second image. Keep the same face, hair, pose, framing, background and light as the first image, so this photo matches the rest of the collection shot on the same model.
+```
+
+## 36. Suit from a product photo
+
+Tags: try-on, suit, menswear, two images
+
+```text
+Dress the man in the first image in the suit from the second image. Match the fabric, color, lapel width, button stance and trouser break exactly, with a natural fit across the shoulders. Keep his face, hair, pose and background.
+```
+
+## 37. Knitwear texture kept
+
+Tags: try-on, sweater, knitwear, two images
+
+```text
+Put the sweater from the second image on the person in the first image. Keep the knit pattern, the yarn thickness and the ribbed cuffs exactly as they are; the cable stitches should still be visible. Keep the face, pose and background.
+```
+
+## 38. Kids' outfit from a product photo
+
+Tags: try-on, kids, e-commerce, two images
+
+```text
+Dress the child in the first image in the outfit from the second image. Keep the colors, the print and the sizing true to a child's clothing, nothing oversized. Keep the child's face, pose and background unchanged.
+```
+
+## 39. Outfit from one sentence
+
+Tags: outfit, describe, text only
+
+```text
+Change the outfit to a camel wool coat over a cream turtleneck, straight dark jeans and brown leather boots. Give each piece its usual length. Keep the face, hair, pose, background and light unchanged.
+```
+
+## 40. Same outfit, new color
+
+Tags: outfit, recolor, e-commerce
+
+```text
+Keep the exact same dress, cut and fabric, and change only its color to deep emerald green. The folds, shine and stitching should look the same as in the original photo. Keep the model, pose and background.
+```
+
+## 41. Swimwear to resort wear
+
+Tags: outfit, resort, summer
+
+```text
+Change her outfit to a white linen button-down shirt worn open over a black one-piece swimsuit, with a wide straw hat. Keep her face, pose and the pool background unchanged.
+```
+
+## 42. Office look for a lookbook
+
+Tags: outfit, workwear, lookbook
+
+```text
+Change the outfit to a tailored charcoal blazer, a white silk blouse and wide-leg grey trousers that reach the floor. Keep the model's face, hair, pose and the city street background.
+```
+
+## 43. Streetwear set
+
+Tags: outfit, streetwear, casual
+
+```text
+Change his clothes to an oversized black hoodie, loose olive cargo pants and white high-top sneakers. Keep his face, pose and the brick wall background unchanged.
+```
+
+## 44. Wedding guest dress
+
+Tags: outfit, dress, occasion
+
+```text
+Change her outfit to a floor-length dusty blue chiffon dress with flutter sleeves, suitable for a summer wedding guest. Keep her face, hairstyle, pose and the garden background.
+```
+
+## 45. Try on before buying
+
+Tags: try-on, shopping, personal, two images
+
+```text
+Dress me, the person in the first image, in the jacket from the second image, a screenshot from an online store. Show how it would actually fit my build, without changing my body shape. Keep my face, pose and background.
+```
+
+## 46. Top only, keep the bottoms
+
+Tags: try-on, partial, two images
+
+```text
+Replace only the top in the first image with the blouse from the second image. Keep the person's jeans, belt, shoes, face, pose and background exactly as they are.
+```
+
+## 47. Layer a coat over the outfit
+
+Tags: try-on, layering, outerwear, two images
+
+```text
+Add the trench coat from the second image over the outfit the person in the first image is already wearing, worn open so the original clothes show underneath. Keep the coat's color and belt, and keep the face, pose and background.
+```
+
+## 48. Ghost mannequin to model
+
+Tags: try-on, e-commerce, ghost mannequin, two images
+
+```text
+The second image is a ghost mannequin product photo of a knit dress. Dress the model in the first image in that dress, with the same neckline, sleeve length and hem. Keep her face, pose, the white studio background and the soft light.
+```
+
+## 49. Seasonal restyle of one photo
+
+Tags: outfit, seasonal, winter
+
+```text
+Change the outfit for winter: a long navy puffer coat, a grey knit scarf, dark jeans and black snow boots. Keep the person's face, pose and the same street, with the light unchanged.
+```
+
+## 50. Vintage 1970s outfit
+
+Tags: outfit, vintage, retro
+
+```text
+Change the outfit to a 1970s look: a brown suede fringe jacket, a cream ribbed turtleneck and high-waisted flared jeans. Keep the face, hair, pose and background unchanged.
+```

@@ -4620,6 +4620,297 @@
     "prompt": "Change her daytime outfit to a night-out look: a black silk slip skirt, a fitted black top and thin gold jewelry. Keep her face, hair and pose, and the same restaurant background."
   },
   {
+    "id": "image-to-image/outfit-try-on/31",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 31,
+    "title": "Flat-lay dress on a model",
+    "tags": [
+      "try-on",
+      "dress",
+      "e-commerce",
+      "two images"
+    ],
+    "prompt": "Dress the woman in the first image in the dress from the second image, which is a flat lay. Match its color, fabric, print, buttons and length exactly, and let it hang naturally on her body. Keep her face, hair, pose, background and light unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/32",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 32,
+    "title": "Hanger shot to on-model photo",
+    "tags": [
+      "try-on",
+      "shirt",
+      "e-commerce",
+      "two images"
+    ],
+    "prompt": "Put the shirt from the second image, shot on a hanger, on the model in the first image. Keep the print lined up the way it is on the real shirt, keep the collar shape and button count, and tuck it in the way the model's current top is worn. Keep the face, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/33",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 33,
+    "title": "Mannequin to real model",
+    "tags": [
+      "try-on",
+      "e-commerce",
+      "mannequin",
+      "two images"
+    ],
+    "prompt": "The second image shows a coat on a store mannequin. Dress the person in the first image in that coat, with the same color, lapels, pockets and length. Fit it to a real body with soft folds at the elbows. Keep the person's face, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/34",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 34,
+    "title": "Keep the garment length",
+    "tags": [
+      "try-on",
+      "length",
+      "skirt",
+      "two images"
+    ],
+    "prompt": "Dress the person in the first image in the skirt from the second image. A midi skirt stays midi: the hem should fall at mid-calf, not above the knee. Keep the fabric, pleats and color exactly, and keep the top, face and pose unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/35",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 35,
+    "title": "One model, a whole collection",
+    "tags": [
+      "try-on",
+      "lookbook",
+      "e-commerce",
+      "series"
+    ],
+    "prompt": "Dress the model in the first image in the outfit from the second image. Keep the same face, hair, pose, framing, background and light as the first image, so this photo matches the rest of the collection shot on the same model."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/36",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 36,
+    "title": "Suit from a product photo",
+    "tags": [
+      "try-on",
+      "suit",
+      "menswear",
+      "two images"
+    ],
+    "prompt": "Dress the man in the first image in the suit from the second image. Match the fabric, color, lapel width, button stance and trouser break exactly, with a natural fit across the shoulders. Keep his face, hair, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/37",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 37,
+    "title": "Knitwear texture kept",
+    "tags": [
+      "try-on",
+      "sweater",
+      "knitwear",
+      "two images"
+    ],
+    "prompt": "Put the sweater from the second image on the person in the first image. Keep the knit pattern, the yarn thickness and the ribbed cuffs exactly as they are; the cable stitches should still be visible. Keep the face, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/38",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 38,
+    "title": "Kids' outfit from a product photo",
+    "tags": [
+      "try-on",
+      "kids",
+      "e-commerce",
+      "two images"
+    ],
+    "prompt": "Dress the child in the first image in the outfit from the second image. Keep the colors, the print and the sizing true to a child's clothing, nothing oversized. Keep the child's face, pose and background unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/39",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 39,
+    "title": "Outfit from one sentence",
+    "tags": [
+      "outfit",
+      "describe",
+      "text only"
+    ],
+    "prompt": "Change the outfit to a camel wool coat over a cream turtleneck, straight dark jeans and brown leather boots. Give each piece its usual length. Keep the face, hair, pose, background and light unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/40",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 40,
+    "title": "Same outfit, new color",
+    "tags": [
+      "outfit",
+      "recolor",
+      "e-commerce"
+    ],
+    "prompt": "Keep the exact same dress, cut and fabric, and change only its color to deep emerald green. The folds, shine and stitching should look the same as in the original photo. Keep the model, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/41",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 41,
+    "title": "Swimwear to resort wear",
+    "tags": [
+      "outfit",
+      "resort",
+      "summer"
+    ],
+    "prompt": "Change her outfit to a white linen button-down shirt worn open over a black one-piece swimsuit, with a wide straw hat. Keep her face, pose and the pool background unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/42",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 42,
+    "title": "Office look for a lookbook",
+    "tags": [
+      "outfit",
+      "workwear",
+      "lookbook"
+    ],
+    "prompt": "Change the outfit to a tailored charcoal blazer, a white silk blouse and wide-leg grey trousers that reach the floor. Keep the model's face, hair, pose and the city street background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/43",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 43,
+    "title": "Streetwear set",
+    "tags": [
+      "outfit",
+      "streetwear",
+      "casual"
+    ],
+    "prompt": "Change his clothes to an oversized black hoodie, loose olive cargo pants and white high-top sneakers. Keep his face, pose and the brick wall background unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/44",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 44,
+    "title": "Wedding guest dress",
+    "tags": [
+      "outfit",
+      "dress",
+      "occasion"
+    ],
+    "prompt": "Change her outfit to a floor-length dusty blue chiffon dress with flutter sleeves, suitable for a summer wedding guest. Keep her face, hairstyle, pose and the garden background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/45",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 45,
+    "title": "Try on before buying",
+    "tags": [
+      "try-on",
+      "shopping",
+      "personal",
+      "two images"
+    ],
+    "prompt": "Dress me, the person in the first image, in the jacket from the second image, a screenshot from an online store. Show how it would actually fit my build, without changing my body shape. Keep my face, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/46",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 46,
+    "title": "Top only, keep the bottoms",
+    "tags": [
+      "try-on",
+      "partial",
+      "two images"
+    ],
+    "prompt": "Replace only the top in the first image with the blouse from the second image. Keep the person's jeans, belt, shoes, face, pose and background exactly as they are."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/47",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 47,
+    "title": "Layer a coat over the outfit",
+    "tags": [
+      "try-on",
+      "layering",
+      "outerwear",
+      "two images"
+    ],
+    "prompt": "Add the trench coat from the second image over the outfit the person in the first image is already wearing, worn open so the original clothes show underneath. Keep the coat's color and belt, and keep the face, pose and background."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/48",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 48,
+    "title": "Ghost mannequin to model",
+    "tags": [
+      "try-on",
+      "e-commerce",
+      "ghost mannequin",
+      "two images"
+    ],
+    "prompt": "The second image is a ghost mannequin product photo of a knit dress. Dress the model in the first image in that dress, with the same neckline, sleeve length and hem. Keep her face, pose, the white studio background and the soft light."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/49",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 49,
+    "title": "Seasonal restyle of one photo",
+    "tags": [
+      "outfit",
+      "seasonal",
+      "winter"
+    ],
+    "prompt": "Change the outfit for winter: a long navy puffer coat, a grey knit scarf, dark jeans and black snow boots. Keep the person's face, pose and the same street, with the light unchanged."
+  },
+  {
+    "id": "image-to-image/outfit-try-on/50",
+    "type": "image-to-image",
+    "category": "outfit-try-on",
+    "category_title": "Outfit swap and virtual try-on",
+    "number": 50,
+    "title": "Vintage 1970s outfit",
+    "tags": [
+      "outfit",
+      "vintage",
+      "retro"
+    ],
+    "prompt": "Change the outfit to a 1970s look: a brown suede fringe jacket, a cream ribbed turtleneck and high-waisted flared jeans. Keep the face, hair, pose and background unchanged."
+  },
+  {
     "id": "image-to-image/pets/1",
     "type": "image-to-image",
     "category": "pets",

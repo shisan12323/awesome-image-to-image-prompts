@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-A collection of <!-- TOTAL -->780<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
+A collection of <!-- TOTAL -->800<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
 
 All prompts are in plain files you can clone, search and reuse: one Markdown file per category, plus `prompts.json` and `prompts.csv` with everything in one place.
 
@@ -151,7 +151,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 ## All categories
 
 <!-- CATEGORIES:START -->
-**Image-to-image** (540)
+**Image-to-image** (560)
 
 | Category | Prompts |
 |---|---|
@@ -165,7 +165,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 | [Headshots and portraits](prompts/image-to-image/headshot-portrait.md) | 30 |
 | [Interior design and real estate](prompts/image-to-image/interior-real-estate.md) | 30 |
 | [Change lighting, weather and season](prompts/image-to-image/light-weather-season.md) | 30 |
-| [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md) | 30 |
+| [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md) | 50 |
 | [Pets](prompts/image-to-image/pets.md) | 30 |
 | [Product photos](prompts/image-to-image/product-photo.md) | 30 |
 | [Remove, add and expand](prompts/image-to-image/remove-add-expand.md) | 30 |
@@ -228,11 +228,13 @@ These ideas went viral elsewhere. The prompts in this repo are rewritten; follow
 | GTA 6 filter | A selfie redrawn as open-world game loading-screen art | [GTA 6 filter examples](https://pictcraft.com/gta-6-filter) |
 | Ugly Christmas sweater | Yourself, your family or your pet in a loud holiday knit | [Ugly Christmas sweater generator](https://pictcraft.com/ugly-christmas-sweater-generator) |
 | AI Christmas card | A family photo turned into a printable holiday card | [AI Christmas card generator](https://pictcraft.com/ai-christmas-card-generator) |
+| Flat lay to on-model | A product photo of a garment put on a real model for a store listing | [AI clothes changer](https://pictcraft.com/ai-clothes-changer) |
 
 ## Changelog
 
 The full history is in [CHANGELOG.md](CHANGELOG.md).
 
+- **2026-11-23**: added 20 prompts to [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md) for clothing sellers: flat lays, hanger shots and mannequin photos put on a model, garment length kept, one model across a collection; one new trend.
 - **2026-11-20**: added [Christmas and holiday photos](prompts/image-to-image/christmas-holiday.md) (Christmas photos, ugly sweaters, holiday cards) and [Video game looks](prompts/image-to-image/game-looks.md) (GTA 6 filter style, pixel art, character select screens); three new trends.
 - **2026-11-17**: first release, 720 prompts in 24 categories.
 
