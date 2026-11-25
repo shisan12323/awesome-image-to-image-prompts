@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-A collection of <!-- TOTAL -->800<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
+A collection of <!-- TOTAL -->820<!-- /TOTAL --> copy-ready **image to image AI prompts** and text-to-image prompts, organized by task: restore an old photo, change the background, swap an outfit, make a headshot, stage a room, shoot a product, swap gender, turn a photo into a figurine, make a Christmas card or turn a selfie into game art. Every prompt is plain English and works with instruction-based image editors such as GPT Image, Nano Banana, Seedream 5.5, Kling Image and FLUX Kontext.
 
 All prompts are in plain files you can clone, search and reuse: one Markdown file per category, plus `prompts.json` and `prompts.csv` with everything in one place.
 
@@ -151,7 +151,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 ## All categories
 
 <!-- CATEGORIES:START -->
-**Image-to-image** (560)
+**Image-to-image** (580)
 
 | Category | Prompts |
 |---|---|
@@ -160,7 +160,7 @@ For gender swap results, see the [gender swap AI examples on PictCraft](https://
 | [Christmas and holiday photos](prompts/image-to-image/christmas-holiday.md) | 30 |
 | [Combine several images](prompts/image-to-image/combine-images.md) | 30 |
 | [Figurines, toys and stickers](prompts/image-to-image/figurine-toy-sticker.md) | 30 |
-| [Video game looks](prompts/image-to-image/game-looks.md) | 30 |
+| [Video game looks](prompts/image-to-image/game-looks.md) | 50 |
 | [Hair, makeup and look](prompts/image-to-image/hair-makeup.md) | 30 |
 | [Headshots and portraits](prompts/image-to-image/headshot-portrait.md) | 30 |
 | [Interior design and real estate](prompts/image-to-image/interior-real-estate.md) | 30 |
@@ -226,6 +226,7 @@ These ideas went viral elsewhere. The prompts in this repo are rewritten; follow
 | Hug my younger self | You and your childhood photo together | [Free Press Journal coverage](https://www.freepressjournal.in/lifestyle/how-to-create-hug-my-younger-self-ai-generated-image-know-prompts) |
 | Gender swap | "What would I look like as a man / woman" | [PictCraft gender swap examples](https://pictcraft.com/gender-swap) |
 | GTA 6 filter | A selfie redrawn as open-world game loading-screen art | [GTA 6 filter examples](https://pictcraft.com/gta-6-filter) |
+| GTA 6 prompts | Copy-paste prompts for GTA 6 style selfies, couples and crews in Gemini or ChatGPT | [GTA 6 prompts](https://pictcraft.com/blog/gta-6-prompt) |
 | Ugly Christmas sweater | Yourself, your family or your pet in a loud holiday knit | [Ugly Christmas sweater generator](https://pictcraft.com/ugly-christmas-sweater-generator) |
 | AI Christmas card | A family photo turned into a printable holiday card | [AI Christmas card generator](https://pictcraft.com/ai-christmas-card-generator) |
 | Flat lay to on-model | A product photo of a garment put on a real model for a store listing | [AI clothes changer](https://pictcraft.com/ai-clothes-changer) |
@@ -234,6 +235,7 @@ These ideas went viral elsewhere. The prompts in this repo are rewritten; follow
 
 The full history is in [CHANGELOG.md](CHANGELOG.md).
 
+- **2026-11-25**: added 20 GTA 6 prompts to [Video game looks](prompts/image-to-image/game-looks.md): loading screen, cover art, mugshot, phone wallpaper, couples, crews, pets and Vice City scenes, for Gemini and ChatGPT; one new trend.
 - **2026-11-23**: added 20 prompts to [Outfit swap and virtual try-on](prompts/image-to-image/outfit-try-on.md) for clothing sellers: flat lays, hanger shots and mannequin photos put on a model, garment length kept, one model across a collection; one new trend.
 - **2026-11-20**: added [Christmas and holiday photos](prompts/image-to-image/christmas-holiday.md) (Christmas photos, ugly sweaters, holiday cards) and [Video game looks](prompts/image-to-image/game-looks.md) (GTA 6 filter style, pixel art, character select screens); three new trends.
 - **2026-11-17**: first release, 720 prompts in 24 categories.

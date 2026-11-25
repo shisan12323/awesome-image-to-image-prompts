@@ -1,6 +1,6 @@
 # Video game looks
 
-Prompts that turn your photo into game art: loading-screen illustrations, open-world game moments, pixel art, character select screens and more. Upload a selfie and keep your face the same. For the GTA 6 loading-screen look, try the [GTA 6 filter](https://pictcraft.com/gta-6-filter).
+Prompts that turn your photo into game art: loading-screen illustrations, open-world game moments, pixel art, character select screens and more. Upload a selfie and keep your face the same. For the GTA 6 loading-screen look, try the [GTA 6 filter](https://pictcraft.com/gta-6-filter). Prompts 31–50 are GTA 6 prompts for Gemini and ChatGPT; each has an example picture in the [GTA 6 prompts](https://pictcraft.com/blog/gta-6-prompt) list.
 
 ## 1. Open-world game loading-screen art
 
@@ -240,4 +240,164 @@ Tags: game over, funny, retro
 
 ```text
 Add a retro "GAME OVER" screen to this photo of me asleep on the sofa: big pixel letters in the middle, "Continue? 9" countdown below and a dark overlay on the photo. Keep the photo underneath unchanged.
+```
+
+## 31. Loading screen portrait
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn the person in this photo into a GTA 6 loading screen portrait: a confident half-length pose on a hotel balcony, palm trees and a pink sunset on one side, pastel art-deco hotels on the other. Keep the face and the clothes exactly as they are. Painted GTA 6 style with bold outlines and cel-shaded light. No text or logos.
+```
+
+## 32. Game cover art
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn this photo into GTA 6 style cover art: one tall portrait of the person in the middle, wearing their own clothes, with three smaller slanted panels around it showing the person driving a convertible on the beach, on a yacht deck and under neon signs at night. Keep the face recognizable in every panel. Thick dark borders, painted look, no text or logos.
+```
+
+## 33. Mugshot
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn the person in this photo into a GTA 6 style mugshot: standing in front of a height chart wall, holding a blank board at chest height, slight smirk, harsh camera flash. Keep the face and the clothes exactly as they are. Painted GTA 6 look with a hot pink rim light. Leave the board blank, no text or logos.
+```
+
+## 34. Beach day
+
+Tags: gta 6 prompt, portrait
+
+```text
+Put the person in this photo on a GTA 6 beach at midday: sitting on the railing of a pastel lifeguard tower, turquoise water, beach umbrellas and art-deco hotels behind. Keep the face and the clothes exactly as they are. Bright, sunny GTA 6 style with bold outlines and cel-shaded shadows. No text or logos.
+```
+
+## 35. Supercar at the marina
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn this photo into a GTA 6 style poster: the person leaning on a glossy pink supercar on a marina pier at golden hour, arms crossed, white yachts and a city skyline behind. Keep the face and the clothes exactly as they are. Painted GTA 6 look, orange and teal light, bold outlines. No text or logos.
+```
+
+## 36. Phone wallpaper
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn the person in this photo into a GTA 6 phone wallpaper: the person small in the lower third, standing on a rooftop edge looking over the city, a huge pink and orange sunset sky filling the rest, palm silhouettes and lit towers below. Keep the face and the clothes as they are. Tall poster, no text or logos.
+```
+
+## 37. Profile picture
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn the person in this photo into a GTA 6 profile picture: a head-and-shoulders portrait, face large and centered, slight confident smile, a soft palm tree and pink and teal neon glow behind. Keep the face and the clothes exactly as they are. Painted GTA 6 style with bold outlines. No text or logos.
+```
+
+## 38. Alligator at the gas station store
+
+Tags: gta 6 prompt, portrait
+
+```text
+Turn the person in this photo into a GTA 6 meme: standing at the counter of a late-night gas station store holding a giant slushie, deadpan face, while an alligator strolls down the snack aisle behind. Keep the face and the clothes exactly as they are. Painted GTA 6 style, fluorescent light, no text or logos.
+```
+
+## 39. Night drive on the causeway
+
+Tags: gta 6 couple prompt, couple
+
+```text
+Turn the two people in this photo into a GTA 6 couple poster: driving an open-top convertible across a causeway at night, one at the wheel, the other with an arm out in the wind, the lit skyline behind. Keep both faces and their clothes exactly as they are, and do not blend the faces. GTA 6 style, no text or logos.
+```
+
+## 40. Roadside diner
+
+Tags: gta 6 couple prompt, couple
+
+```text
+Turn the two people in this photo into a GTA 6 couple scene: side by side in a red booth of a neon roadside diner, sharing a milkshake with two straws, police lights flashing outside the window. Keep both faces and their clothes exactly as they are, and do not blend the faces. Painted GTA 6 style, no text or logos.
+```
+
+## 41. Motel balcony
+
+Tags: gta 6 couple prompt, couple
+
+```text
+Turn the two people in this photo into a GTA 6 couple poster: leaning together on a pastel motel balcony at sunset, a turquoise pool and a purple sports car below, pink sky behind. Keep both faces and their clothes exactly as they are, and do not blend the faces. GTA 6 style with bold outlines, no text or logos.
+```
+
+## 42. Couple on a jet ski
+
+Tags: gta 6 couple prompt, couple
+
+```text
+Turn the two people in this photo into a GTA 6 couple shot: riding one jet ski across a turquoise bay at full speed, both laughing, spray everywhere, art-deco hotels on the shore. Keep both faces and their clothes exactly as they are, and do not blend the faces. Bright midday GTA 6 style, no text or logos.
+```
+
+## 43. The crew
+
+Tags: gta 6 prompt, group
+
+```text
+Turn the friends in this photo into a GTA 6 crew: walking side by side down a wide boulevard at sunset, sports cars with headlights on behind them, palm trees and art-deco hotels. Keep every face and everyone's clothes exactly as they are, and keep the same number of people. Painted GTA 6 style, no text or logos.
+```
+
+## 44. Pet in the passenger seat
+
+Tags: gta 6 prompt, group
+
+```text
+Turn the pet in this photo into a GTA 6 style poster: sitting in the passenger seat of an open-top purple sports car with a thick gold chain and sunglasses pushed up on its head, palm trees and a golden hour beach behind. Keep the breed, face and markings exactly as they are. No people, no text or logos.
+```
+
+## 45. Police chase on a sport bike
+
+Tags: gta 6 prompt, action
+
+```text
+Turn the person in this photo into a GTA 6 police chase: riding a sport motorbike between cars on a wet highway at night, no helmet, glancing at the camera, police cars and a helicopter searchlight behind. Keep the face and the clothes exactly as they are. Painted GTA 6 style, red and blue lights, no text or logos.
+```
+
+## 46. Airboat through the swamp
+
+Tags: gta 6 prompt, action
+
+```text
+Turn the person in this photo into a GTA 6 swamp scene: driving an airboat at full speed through sawgrass and mangroves at golden hour, spray flying, an alligator watching from the water. Keep the face and the clothes exactly as they are. Painted GTA 6 style with warm orange light and bold outlines. No text or logos.
+```
+
+## 47. Neon drift
+
+Tags: gta 6 prompt, action
+
+```text
+Turn the person in this photo into a GTA 6 street racing shot: leaning out of a muscle car drifting through a parking garage at night, tire smoke everywhere, pink and teal neon on the pillars. Keep the face and the clothes exactly as they are. Painted GTA 6 style, bold outlines, no text or logos.
+```
+
+## 48. Rooftop helicopter
+
+Tags: gta 6 prompt, action
+
+```text
+Turn the person in this photo into a GTA 6 scene: stepping off a black helicopter on a rooftop helipad at dusk, hair blown by the rotors, the whole city lit up far below. Keep the face and the clothes exactly as they are. Painted GTA 6 style, orange and deep blue sky, no text or logos.
+```
+
+## 49. Night on the neon strip
+
+Tags: gta 6 prompt, vice city
+
+```text
+Put the person in this photo on a GTA 6 neon strip at night: sitting on the door of a vintage convertible, art-deco hotels outlined in pink and teal neon, palm trees and people walking behind. Keep the face and the clothes exactly as they are. Painted Vice City style with bold outlines. No text or logos.
+```
+
+## 50. Yacht party
+
+Tags: gta 6 prompt, vice city
+
+```text
+Turn the person in this photo into a GTA 6 yacht party: leaning on the rail of a white yacht at sunset with a drink, guests dancing under string lights behind, the skyline across the bay. Keep the face and the clothes exactly as they are. Painted GTA 6 style, pink and gold light, no text or logos.
 ```
